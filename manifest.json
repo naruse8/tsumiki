@@ -1,1 +1,1 @@
-{"name":"つみき","short_name":"つみき","start_url":"./","display":"standalone","background_color":"#ffffff","theme_color":"#ffffff","icons":[{"src":"icon.png","sizes":"1248x1248","type":"image/png"}]}
+{"name":"つみき","short_name":"つみき","start_url":"./","scope":"./","display":"standalone","background_color":"#ffffff","theme_color":"#ffffff","icons":[{"src":"icon.png","sizes":"1024x1024","type":"image/png"}]}
